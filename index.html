@@ -488,7 +488,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* ===== Gamania 版新增 ===== */
-.tools{grid-template-columns:repeat(3,1fr)}
+.tools{grid-template-columns:repeat(2,1fr)}
 @media(max-width:1000px){.tools{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.tools{grid-template-columns:1fr}}
 .eval{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink);margin-bottom:40px}
@@ -541,17 +541,15 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
 <header class="nav" id="nav">
   <a class="brand" href="#top"><i></i>曾煥哲 Bories</a>
   <ul id="navlist">
-    <li><a href="#match"><b>01</b>職缺對照</a></li>
+    <li><a href="#match"><b>01</b>實務經驗</a></li>
     <li><a href="#ai"><b>02</b>AI 導入</a></li>
     <li><a href="#auto"><b>03</b>流程自動化</a></li>
     <li><a href="#data"><b>04</b>數據監測</a></li>
-    <li><a href="#ops"><b>05</b>維運協調</a></li>
-    <li><a href="#train"><b>06</b>培訓推廣</a></li>
-    <li><a href="#plan"><b>07</b>90 天提案</a></li>
-    <li><a href="#works"><b>08</b>內容實績</a></li>
-    <li><a href="#career"><b>09</b>經歷</a></li>
+        <li><a href="#train"><b>05</b>培訓推廣</a></li>
+        <li><a href="#works"><b>06</b>內容實績</a></li>
+    <li><a href="#career"><b>07</b>經歷</a></li>
   </ul>
-  <a class="btn btn-dark" href="#contact" style="padding:9px 18px;font-size:13.5px">聯絡我 <span class="arr">→</span></a>
+  <a class="btn btn-dark" href="mailto:bories4114@gmail.com" style="padding:9px 18px;font-size:13.5px">聯絡我 <span class="arr">→</span></a>
 </header>
 
 <main>
@@ -564,7 +562,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
       <p class="lead rv d2">8 年新聞影音實務，現任鏡電視 YouTube 營運組長。<br>我把 AI 和自動化做成<mark>同事每天在用的工具</mark>：在 Google Sheets、Premiere、Chrome 裡加一顆按鈕，省下重複作業，把時間還給新聞判斷。</p>
       <div class="hero-cta rv d3">
         <a class="btn btn-dark" href="#ai">看 AI 導入案例 <span class="arr">→</span></a>
-        <a class="btn btn-line" href="#plan">新聞室 90 天提案 <span class="arr">→</span></a>
+        <a class="btn btn-line" href="#auto">看自動化案例 <span class="arr">→</span></a>
       </div>
     </div>
     <div class="portrait-wrap rv d2">
@@ -587,7 +585,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
 <section class="sec" id="match" data-sec>
   <div class="sec-head">
     <div class="sec-no rv">01 — MATCH</div>
-    <div class="rv d1"><h2>這個職缺的四件事，<br>我都在新聞現場做過</h2></div>
+    <div class="rv d1"><h2>實務經驗</h2></div>
   </div>
   <div class="jd">
     <div class="jd-row rv"><div class="i">A</div>
@@ -601,7 +599,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
     <div class="jd-row rv"><div class="i">C</div>
       <h3>協調技術團隊維持系統運作</h3>
       <ul><li>和直播快剪平台廠商對接斷線通知 webhook，協助追查影音不同步問題</li><li>處理 AI 模型下線、OAuth 授權到期、多人同時操作衝突等維運問題</li><li>自動化平台遇到第三方資安事件時，當天完成止血與查證</li></ul>
-      <div class="proof">即時<span>異常推 Slack 告警</span><a class="jd-link" href="#ops">看案例 <i>↗</i></a></div></div>
+      <div class="proof">即時<span>異常推 Slack 告警</span><a class="jd-link" href="#evo">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">D</div>
       <h3>負責編採團隊之新工具培訓</h3>
       <ul><li>TVBS 時期建立 SOP，培訓並管理 <b>9 位工讀生</b></li><li>目前帶 3 人小組；工具設計成「在原本的表單上加按鈕」，降低學習門檻</li><li>字幕字詞庫設計成小組共用，每個人修的字都讓下一個人受惠</li></ul>
@@ -649,7 +647,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   </div>
   <div class="sheet rv" data-zoom="assets/work/live_sheet_blur.jpg"><img src="assets/work/live_sheet_blur.jpg" alt="直播規劃表（敏感欄位已模糊）"><span>直播規劃表：表頭按鈕「製作封面、需求單、批次建立、回貼 ID」。內部欄位已模糊處理。</span></div>
 
-  <div class="subhead rv"><h3>同一個需求，做了兩版</h3><p>第一版能動，第二版才是同事真的願意用</p></div>
+  <div class="subhead rv" id="evo"><h3>同一個需求，做了兩版</h3><p>第一版能動，第二版才是同事真的願意用</p></div>
   <div class="evo rv">
     <div class="evo-card"><span class="tag">v1 · n8n</span><b>獨立的自動化流程</b><ul><li>表單觸發，51 個節點、4 個頻道分流</li><li>兩人同時送單會互相干擾</li><li>授權到期或連線逾時，整條流程失敗，使用者看不到進度</li></ul></div>
     <div class="evo-arrow">→</div>
@@ -687,26 +685,11 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   <div class="ab-wrap rv" id="abWrap"></div>
 </section>
 
-<!-- ================= 05 OPS ================= -->
-<section class="sec" id="ops" data-sec>
-  <div class="sec-head">
-    <div class="sec-no rv">05 — OPERATIONS</div>
-    <div class="rv d1"><h2>維運與技術協調：<br>出事時知道怎麼處理</h2></div>
-  </div>
-  <div class="ops rv">
-    <div class="ops-row head"><span>遇到的狀況</span><span>我怎麼處理</span><span>學到的原則</span></div>
-    <div class="ops-row"><b>AI 模型被供應商下線</b><span>舊模型停用後整條流程失效。換上新模型，並重寫繁中、台灣用語的標籤提示詞。</span><em>依賴外部模型，要留替換方案</em></div>
-    <div class="ops-row"><b>兩人同時送單，直播建立失敗</b><span>查出是刪除步驟互相干擾。改成排程逐筆處理，刪除前先封存。</span><em>多人共用的系統，先想併發</em></div>
-    <div class="ops-row"><b>廠商後台改版，工具失效</b><span>直播快剪平台介面從表格改成卡片，重寫定位邏輯，並加上 E001–E008 錯誤代碼。</span><em>錯誤要讓非技術同事也講得清楚</em></div>
-    <div class="ops-row"><b>第三方平台資安事件</b><span>當天關閉對外連線、輪替密碼、檢查紀錄確認沒有入侵，之後把自動化遷移到 Google Apps Script。</span><em>先止血，再查證，再改架構</em></div>
-    <div class="ops-row"><b>和廠商串接斷線通知</b><span>跟廠商對接 webhook 格式與驗證碼，用 Apps Script 接收後轉發 Slack，測試通知已打通。</span><em>規格先談清楚，串接才快</em></div>
-  </div>
-</section>
 
 <!-- ================= 06 TRAIN ================= -->
 <section class="sec" id="train" data-sec>
   <div class="sec-head">
-    <div class="sec-no rv">06 — ENABLEMENT</div>
+    <div class="sec-no rv">05 — ENABLEMENT</div>
     <div class="rv d1"><h2>培訓與推廣：<br>工具要有人用才算數</h2></div>
   </div>
   <div class="principles">
@@ -724,60 +707,11 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   <p class="foot-note rv">實績：TVBS 時期建立 SOP，培訓並管理 9 位工讀生；鏡電視帶 3 人小組，字幕字詞庫由小組共用維護。</p>
 </section>
 
-<!-- ================= 07 PLAN ================= -->
-<section class="sec" id="plan" data-sec>
-  <div class="sec-head">
-    <div class="sec-no rv">07 — PROPOSAL</div>
-    <div class="rv d1"><h2>進入新聞室的前 90 天，<br>我會這樣做</h2></div>
-  </div>
-  <div class="phases">
-    <div class="ph-tabs rv" id="phTabs">
-      <button class="ph-tab on" data-p="0"><span class="d">DAY 1 – 30</span><b>盤點與快速見效</b></button>
-      <button class="ph-tab" data-p="1"><span class="d">DAY 31 – 60</span><b>小範圍試點</b></button>
-      <button class="ph-tab" data-p="2"><span class="d">DAY 61 – 90</span><b>擴大與監測</b></button>
-    </div>
-    <div class="ph-body rv d1">
-      <div class="ph-pane on">
-        <h4>先聽編採怎麼工作，再決定導入什麼</h4>
-        <p class="goal">目標：畫出產製流程圖，找到最花時間的 3 個環節</p>
-        <div class="tasks">
-          <div class="task"><b>跟編採訪談</b><span>記者、編輯、影音各組，一人 20 分鐘，記下每天重複做的事。</span><span class="from">↳ 實際案例：從直播組日常整理出自動化需求</span></div>
-          <div class="task"><b>流程地圖＋工時估算</b><span>從採訪到上稿畫出每一步，標出耗時與出錯點。</span><span class="from">↳ 實際案例：直播設定 3 小時的拆解</span></div>
-          <div class="task"><b>挑 1–2 個快速見效</b><span>例如字幕、標題建議、素材整理，兩週內能上線的先做。</span><span class="from">↳ 實際案例：Premiere AI 字幕插件</span></div>
-          <div class="task"><b>工具評估表</b><span>準確度、成本、資安、易用性四項打分，讓決策有依據。</span><span class="from">↳ 實際案例：字幕工具與 AI 剪輯的成本評估</span></div>
-        </div>
-        <div class="kpi-line">追蹤指標 <span class="tag">訪談數</span><span class="tag">痛點清單</span><span class="tag">快速見效上線數</span></div>
-      </div>
-      <div class="ph-pane">
-        <h4>小範圍試用，用數字證明有效</h4>
-        <p class="goal">目標：一個組先用，量到節省的工時和錯誤率</p>
-        <div class="tasks">
-          <div class="task"><b>試點導入</b><span>選一個組、一個流程，工具長在他們原本的工作台上。</span><span class="from">↳ 實際案例：直播自動化設定系統</span></div>
-          <div class="task"><b>建立成效指標</b><span>節省工時、錯誤率、使用率，試點前後對比。</span><span class="from">↳ 實際案例：3 小時 → 1 小時</span></div>
-          <div class="task"><b>操作卡與教學</b><span>一頁式操作卡＋10 分鐘示範，收集回饋。</span><span class="from">↳ 實際案例：表頭按鈕設計</span></div>
-          <div class="task"><b>內容把關機制</b><span>AI 產出的數字、人名，設計查核關卡再發布。</span><span class="from">↳ 實際案例：收盤新聞的三道查核</span></div>
-        </div>
-        <div class="kpi-line">追蹤指標 <span class="tag">節省工時</span><span class="tag">錯誤率</span><span class="tag">使用率</span></div>
-      </div>
-      <div class="ph-pane">
-        <h4>擴大到更多組，並讓系統穩定運作</h4>
-        <p class="goal">目標：成功的試點複製出去，建立監測與維運機制</p>
-        <div class="tasks">
-          <div class="task"><b>推廣到更多組</b><span>帶著試點數據說服下一組，種子使用者協助教學。</span><span class="from">↳ 實際案例：字詞庫小組共用</span></div>
-          <div class="task"><b>成效儀表板</b><span>使用率、節省工時每月更新，讓主管看得到成果。</span><span class="from">↳ 實際案例：20 萬觀看追蹤器、週報自動化</span></div>
-          <div class="task"><b>告警與維運 SOP</b><span>出錯即時通知，跟技術團隊約定處理流程。</span><span class="from">↳ 實際案例：Slack 即時告警</span></div>
-          <div class="task"><b>每月檢討</b><span>哪些工具沒人用、為什麼，決定改善或下架。</span><span class="from">↳ 實際案例：n8n v1 → Sheets v2 的改版</span></div>
-        </div>
-        <div class="kpi-line">追蹤指標 <span class="tag gold">導入組數</span><span class="tag gold">月節省工時</span><span class="tag gold">系統可用率</span></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ================= 08 WORKS ================= -->
 <section class="sec" id="works" data-sec>
   <div class="sec-head">
-    <div class="sec-no rv">08 — CONTENT</div>
+    <div class="sec-no rv">06 — CONTENT</div>
     <div class="rv d1"><h2>內容實績：<br>懂新聞，工具才做得對</h2></div>
   </div>
   <div id="rows"></div>
@@ -786,7 +720,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
 <!-- ================= 09 CAREER ================= -->
 <section class="sec" id="career" data-sec>
   <div class="sec-head">
-    <div class="sec-no rv">09 — CAREER</div>
+    <div class="sec-no rv">07 — CAREER</div>
     <div class="rv d1"><h2>經歷</h2></div>
   </div>
   <div class="career">
@@ -815,19 +749,8 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
-<section class="sec" id="contact" data-sec style="border-top:0">
-  <div class="contact rv">
-    <div class="kicker" style="color:#9AA4B2">Contact</div>
-    <h2 style="margin-top:14px">把 AI 變成新聞室每天在用的工具，<br><span>我已經在做，也想帶到更大的團隊。</span></h2>
-    <p>謝謝您花時間看完。歡迎直接問我任何工具背後的細節。</p>
-    <div class="row">
-      <a class="btn btn-dark" href="mailto:bories4114@gmail.com">bories4114@gmail.com <span class="arr">→</span></a>
-    </div>
-  </div>
-</section>
 </main>
-<footer>© 2026 曾煥哲 Bories Tseng · 作品集</footer>
+<footer>© 2026 曾煥哲 Bories Tseng · <a href="mailto:bories4114@gmail.com" style="text-decoration:underline">bories4114@gmail.com</a></footer>
 
 <div class="modal" id="modal" aria-hidden="true"><div class="scrim" data-close></div><div class="panel" id="panel"><button class="x" data-close aria-label="關閉">×</button><div id="mbody"></div></div></div>
 
@@ -847,19 +770,16 @@ const VIDEOS = [
 const CATS = [{k:'short',n:'Shorts',d:'短影音爆款'},{k:'long',n:'長影音',d:'完整版與內容重製'}];
 
 const TOOLS = [
-  {title:'股市收盤新聞產生器', desc:'收盤後自動產生台股收盤新聞稿。AI 負責寫，三道關卡負責確保數字正確。', res:'3 道', resLabel:'數據查核關卡', icon:'stock',
-    pain:['固定格式的收盤稿每天都要寫，耗記者時間','AI 寫數字最怕錯，錯一個數字就是新聞錯誤'],
-    how:['Apps Script ＋ Gemini 2.5 Flash 生成稿件','收盤時間檢查：未收盤不能產生','與證交所資料交叉驗證','產生後鎖定，避免重複產生','四步驟卡片介面，並可一鍵帶入新聞後台欄位'],
-    out:['記者只需檢查與發稿','數字以官方資料為準，AI 不能自己編'], shots:[]},
+  {title:'台股收盤快訊產生器', desc:'收盤後抓資料、對官方定案值、AI 生成快訊、人工審核後發布。AI 只負責寫，數字一律以證交所為準。', res:'4 步', resLabel:'抓取 → 核對 → 生成 → 人工審核', img:'assets/work/stock_1.jpg',
+    pain:['固定格式的收盤快訊每天都要寫，耗記者時間','AI 寫數字最怕錯，錯一個數字就是新聞錯誤'],
+    how:['1. 13:35 後抓即時報價；資料未到 13:30 定案前自動重試','2. 13:45 後補抓族群強弱，並與證交所官方定案值交叉核對','3. 核對沒通過，生成按鈕會被鎖住；資料可先手動修正','4. AI 生成標題與內文，依漲跌自動帶出配圖','5. 一鍵搜尋其他媒體比對數字，搭配發布前人工檢查清單'],
+    out:['記者只需審核與發稿','數字以證交所定案值為準，AI 不能改數字','文末自動標註「AI 協助撰寫、經人工核實」'],
+    shots:['assets/work/stock_1.jpg','assets/work/stock_2.jpg','assets/work/stock_3.jpg','assets/work/stock_4.jpg','assets/work/stock_5.jpg']},
   {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音字幕費用', img:'assets/work/ai_premiere_plugin.jpg',
     pain:['現成字幕服務斷句不準，人名、專有名詞常錯','每天約 20 支 1 分鐘短影音，上字最花時間'],
     how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識＋LLM 斷句，依字幕安全框決定長度','字詞庫做成插件內的編輯介面，小組共用'],
     out:['內容產出效率提升 15%','單支短影音字幕約 0.006 美元','字詞庫越用越準'],
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
-  {title:'稿單小幫手', desc:'把新聞稿單和快剪平台的 AI 逐字摘要自動配對，記者找 SOT 段落更快。', res:'1 鍵', resLabel:'稿單對應素材', icon:'match',
-    pain:['記者要在大量直播、採訪素材裡找對應稿件的段落','人工比對稿單和素材很花時間'],
-    how:['做成 Chrome 擴充，在原本的平台頁面上使用','讀取稿單資料與平台的 AI 摘要','用 Groq（Llama 4 Scout）做語意配對','分頁、逐步載入，大量資料也能用'],
-    out:['記者不用離開原本的系統','找素材從翻找變成點選'], shots:[]},
   {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
     pain:['國際記者會需要即時口譯','口譯成本高，臨時很難找到人'],
     how:['語音偵測切段，Whisper 語音轉文字','LLM 翻成繁體中文，OpenCC 統一用字','字幕介面嵌入 OBS，畫面保留最近 4 句'],
@@ -870,10 +790,6 @@ const TOOLS = [
     how:['Chrome 擴充，在文章頁側邊直接開啟','自動帶入標題、主圖與畫面來源','選取文字即可標記黃色重點字','標題字級依字數自動調整'],
     out:['版型、字級、品牌元素全部統一','不會設計的同事也能自己出圖'],
     shots:['assets/work/social_card_tool_panel.jpg','assets/work/social_card_tool.jpg']},
-  {title:'政治行程整理（Gemini → Slack）', desc:'記者每天在社群貼的政治行程，一鍵整理成「時間｜人物｜活動」推到 Slack。', res:'試用中', resLabel:'控制每次 AI 用量', icon:'cal',
-    pain:['行程散在社群貼文的留言裡，每天要人工整理','漏看一場行程就可能漏掉直播'],
-    how:['Chrome 擴充手動觸發，只讀目前開啟的貼文','不讀圖片，控制每次 AI 費用','Gemini 整理成固定格式，重點人物置頂','附上直播共訊連結，推送到 Slack'],
-    out:['團隊每天在 Slack 就看得到完整行程','半自動設計，保留人工確認'], shots:[]},
 ];
 
 const FLOWS = [
@@ -1024,7 +940,7 @@ function openCase(t){
 document.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(z&&!e.target.closest('.w'))openImg(z.dataset.zoom)});
 
 /* ---------- plan phases ---------- */
-$('#phTabs').addEventListener('click',e=>{const b=e.target.closest('.ph-tab');if(!b)return;
+$('#phTabs')&&$('#phTabs').addEventListener('click',e=>{const b=e.target.closest('.ph-tab');if(!b)return;
   $$('.ph-tab').forEach(x=>x.classList.toggle('on',x===b));$$('.ph-pane').forEach((p,i)=>p.classList.toggle('on',i==b.dataset.p))});
 
 /* ---------- charts ---------- */
