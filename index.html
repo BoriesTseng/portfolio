@@ -602,7 +602,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
       <div class="proof">即時<span>異常推 Slack 告警</span><a class="jd-link" href="#evo">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">D</div>
       <h3>工具培訓</h3>
-      <ul><li>TVBS 時期建立 SOP，培訓並管理 <b>9 位工讀生</b></li><li>目前帶 3 人小組；工具設計成「在原本的表單上加按鈕」，降低學習門檻</li><li>字幕字詞庫設計成小組共用，每個人修的字都讓下一個人受惠</li></ul>
+      <ul><li>TVBS 時期建立 SOP，培訓並管理 <b>9 位工讀生</b></li><li>目前帶 3 人小組；工具設計成「在原本的表單上加按鈕」，降低學習門檻</li></ul>
       <div class="proof">9 位<span>培訓與管理工讀生</span><a class="jd-link" href="#train">看案例 <i>↗</i></a></div></div>
   </div>
 </section>
@@ -707,7 +707,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
     <div class="st"><b>3. 一頁式操作卡</b><span>三步驟＋常見錯誤，貼在工作台旁邊就查得到。</span></div>
     <div class="st"><b>4. 追蹤使用率</b><span>看誰在用、卡在哪一步，一週後再回訪調整。</span></div>
   </div>
-  <p class="foot-note rv">實績：TVBS 時期建立 SOP，培訓並管理 9 位工讀生；鏡電視帶 3 人小組，字幕字詞庫由小組共用維護。</p>
+  <p class="foot-note rv">實績：TVBS 時期建立 SOP，培訓並管理 9 位工讀生；鏡電視帶 3 人小組。</p>
 </section>
 
 
@@ -780,12 +780,12 @@ const TOOLS = [
     shots:['assets/work/stock_1.jpg','assets/work/stock_2.jpg','assets/work/stock_3.jpg','assets/work/stock_4.jpg','assets/work/stock_5.jpg']},
   {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音字幕費用', img:'assets/work/ai_premiere_plugin.jpg',
     pain:['現成字幕服務斷句不準，人名、專有名詞常錯','每天約 20 支 1 分鐘短影音，上字最花時間'],
-    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識＋LLM 斷句，依字幕安全框決定長度','字詞庫做成插件內的編輯介面，小組共用'],
+    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識：ElevenLabs Scribe v2 API','斷句：再交給 LLM，依字幕安全框決定長度','字詞庫：Google Sheets 當資料庫，插件內可直接編輯','插件框架：Adobe UXP 面板'],
     out:['內容產出效率提升 15%','單支短影音字幕約 0.006 美元','字詞庫越用越準'],
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
   {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
     pain:['國際記者會需要即時口譯','口譯成本高，臨時很難找到人'],
-    how:['語音偵測切段，Whisper 語音轉文字','LLM 翻成繁體中文，OpenCC 統一用字','字幕介面嵌入 OBS，畫面保留最近 4 句'],
+    how:['收音：VB-Cable 擷取直播音訊','切段：Silero VAD 偵測人聲，每段送出辨識','語音轉文字：Groq 上的 Whisper 模型','翻譯：LLM 翻成繁體中文，OpenCC 統一繁體用字','顯示：OBS Browser Source 字幕介面，畫面保留最近 4 句'],
     out:['不用口譯也能開外電直播','免費額度內每日約 6 小時直播量'],
     shots:['assets/work/ai_translate_obs.jpg']},
   {title:'社群圖卡產生器', desc:'在新聞文章頁按一下，自動帶入標題、照片與畫面來源，產出統一版型的社群圖卡。', res:'1 鍵', resLabel:'自動帶入文章內容', img:'assets/work/social_card_tool_panel.jpg', pos:'center top',
