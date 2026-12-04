@@ -780,7 +780,7 @@ const TOOLS = [
     shots:['assets/work/stock_1.jpg','assets/work/stock_2.jpg','assets/work/stock_3.jpg','assets/work/stock_4.jpg','assets/work/stock_5.jpg']},
   {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音字幕費用', img:'assets/work/ai_premiere_plugin.jpg',
     pain:['現成字幕服務斷句不準，人名、專有名詞常錯','每天約 20 支 1 分鐘短影音，上字最花時間'],
-    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識：ElevenLabs Scribe v2 API','斷句：再交給 LLM，依字幕安全框決定長度','字詞庫：Google Sheets 當資料庫，插件內可直接編輯','插件框架：Adobe UXP 面板'],
+    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識：ElevenLabs Scribe v2 API','斷句與校正：Claude Haiku 4.5（Anthropic API），依字幕安全框決定長度','字詞庫：JSON 格式的專有名詞表，辨識後自動校正錯字','插件框架：Adobe UXP 面板，後端 Python 部署在 Google Cloud Run'],
     out:['內容產出效率提升 15%','單支短影音字幕約 0.006 美元','字詞庫越用越準'],
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
   {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
