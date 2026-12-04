@@ -488,6 +488,9 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* ===== Gamania 版新增 ===== */
+.pain-box{background:var(--paper);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 16px;margin:-8px 0 22px}
+.pain-box b{font-family:var(--mono);font-size:12px;color:var(--accent-ink);letter-spacing:.08em}
+.pain-box p{font-size:14px;color:var(--ink-2);margin-top:4px}
 .tools{grid-template-columns:repeat(2,1fr)}
 @media(max-width:1000px){.tools{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.tools{grid-template-columns:1fr}}
@@ -634,7 +637,8 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
     <div class="txt">
       <span class="tag gold">代表作</span>
       <h3 style="margin-top:10px">直播自動化設定系統</h3>
-      <p>團隊每天在用的直播規劃表，直接變成控制台。填好標題和時間，多頻道直播、封面、標籤一次設定完成。</p>
+      <p>團隊每天在用的直播規劃表，直接變成控制台。填好標題和時間，就能建好多個頻道的直播、做好封面。</p>
+      <div class="pain-box"><b>痛點</b><p>每場直播都要在每個頻道各設一次標題、時間、標籤，封面要開 Photoshop 套版出圖再上傳，建好之後還要把連結貼回規劃表。一天好幾場，就耗掉 3 小時。</p><p>第一版用 n8n 做，兩個人同時送單就會失敗，大家也不知道到底建好了沒，只能等一下再送一次。</p></div>
       <ol class="pipe"><span class="fill"></span>
         <li><i>1</i><div><b>規劃表填標題、時間</b><span>同事原本就在這張 Google Sheets 上工作</span></div></li>
         <li><i>2</i><div><b>勾選後自動建立直播</b><span>鏡新聞、直播台同步設定標題、時間、說明、清單</span></div></li>
@@ -778,20 +782,20 @@ const TOOLS = [
     how:['1. 13:35 後抓即時報價；資料未到 13:30 定案前自動重試','2. 13:45 後補抓族群強弱，並與證交所官方定案值交叉核對','3. 核對沒通過，生成按鈕會被鎖住；資料可先手動修正','4. AI 生成標題與內文，依漲跌自動帶出配圖','5. 一鍵搜尋其他媒體比對數字，搭配發布前人工檢查清單'],
     out:['編輯只需審核與發稿','數字以證交所定案值為準','搭配媒體數字比對功能，一鍵搜尋 Google 新聞、中央社、鉅亨網，協助編輯做二次查核'],
     shots:['assets/work/stock_1.jpg','assets/work/stock_2.jpg','assets/work/stock_3.jpg','assets/work/stock_4.jpg','assets/work/stock_5.jpg']},
-  {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音語音辨識費用', img:'assets/work/ai_premiere_plugin.jpg',
-    pain:['現成字幕服務斷句不準，人名、專有名詞常錯','每天約 20 支 1 分鐘短影音，上字最花時間'],
+  {title:'Premiere AI 字幕插件', desc:'在 Premiere 裡按一下就能上字幕，人名、地名這類專有名詞會自動校正。', res:'0.006 美元', resLabel:'單支短影音語音辨識費用', img:'assets/work/ai_premiere_plugin.jpg',
+    pain:['網路上的字幕製作軟體很多，但都要跨平台操作，產出後還要再匯回剪接軟體','這個插件直接在剪接軟體裡做字幕，整個工作流程一次完成'],
     how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，設定每月 US$5 預算上限，超過自動停止呼叫','語音辨識：ElevenLabs Scribe v2 API','斷句與校正：Claude Haiku 4.5（Anthropic API），依字幕安全框決定長度','字詞庫：JSON 格式的專有名詞表，辨識後自動校正錯字','插件框架：Adobe UXP 面板，搭配本機 Python 後端'],
-    out:['內容產出效率提升 15%','單支短影音語音辨識約 0.006 美元（59 支實測平均）','字詞庫越用越準'],
+    out:['辨識完自動用字詞庫校正錯字，斷句依字幕框長度切好，編輯只要檢查','內容產出效率提升 15%','每支短影音的語音辨識成本約 0.006 美元，有設月預算上限，超過就自動停'],
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
-  {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
-    pain:['國際記者會需要即時口譯','口譯成本高，臨時很難找到人'],
+  {title:'AI 即時翻譯字幕（直播）', desc:'外電記者會直播時，即時把英文翻成中文字幕，直接疊在直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
+    pain:['國際記者會常常臨時才確定要開直播，找不到口譯，就算找得到，費用也高'],
     how:['收音：VB-Cable 擷取直播音訊','切段：Silero VAD 偵測人聲，每段送出辨識','語音轉文字：Groq 上的 Whisper 模型','翻譯：Groq 上的 Llama 3.3 翻成繁體中文，OpenCC 統一繁體用字','顯示：OBS Browser Source 字幕介面，畫面保留最近 4 句'],
-    out:['不用口譯也能開外電直播','免費額度內每日約 6 小時直播量'],
+    out:['不用口譯也能開外電直播，字幕保留最近 4 句，方便觀眾完整閱讀','在免費額度內，每天可以撐約 6 小時直播'],
     shots:['assets/work/ai_translate_obs.jpg']},
-  {title:'社群圖卡產生器', desc:'在新聞文章頁按一下，自動帶入標題、照片與畫面來源，產出統一版型的社群圖卡。', res:'1 鍵', resLabel:'自動帶入文章內容', img:'assets/work/social_card_tool_panel.jpg', pos:'center top',
-    pain:['每則新聞都要做導流圖卡，手動複製標題、找圖、套版','不同人做的圖卡版型不一致'],
-    how:['Chrome 擴充，在文章頁側邊直接開啟','自動帶入標題、主圖與畫面來源','選取文字即可標記黃色重點字','標題字級依字數自動調整'],
-    out:['版型、字級、品牌元素全部統一','不會設計的同事也能自己出圖'],
+  {title:'社群圖卡產生器', desc:'在鏡新聞文章頁按一下，自動帶入標題、照片和畫面來源做出圖卡，並搭配腳本在 YT 社群自動排程。', res:'−50%', resLabel:'30 分鐘 → 15 分鐘', img:'assets/work/social_card_tool_panel.jpg', pos:'center top',
+    pain:['經營 YT 社群要一直重複下載、貼上，希望可以一鍵抓資料、產出圖片，再讓工具自動排程'],
+    how:['Chrome 擴充，在文章頁側邊直接開啟','自動帶入標題、主圖與畫面來源','選取文字即可標記黃色重點字','標題字級依字數自動調整','文案排程：搭配腳本，自動排程發到 YT 社群'],
+    out:['不會用 Photoshop 的同事也能自己出圖、排程','整體工作流程從 30 分鐘縮短到 15 分鐘','把專注力放在挑選新聞的判斷上'],
     shots:['assets/work/social_card_tool_panel.jpg','assets/work/social_card_tool.jpg']},
 ];
 
@@ -805,10 +809,10 @@ const FLOWS = [
 ];
 
 const MONITOR=[
-  {title:'單月 20 萬觀看追蹤器', desc:'自動盤點本月影片離 20 萬觀看門檻還差多少，分成「要推、觀察、會自然到、已達標」四種狀態，告訴團隊該導流哪幾支。', res:'4 種', resLabel:'狀態自動分類', img:'assets/work/tracker_200k.jpg',
-    pain:['單月 20 萬觀看是團隊的重要門檻，但不知道哪些片「差一點」','等到月底才發現來不及導流'],
+  {title:'單月 20 萬觀看追蹤器', desc:'自動算出這個月每支影片離 20 萬觀看還差多少，告訴團隊今天該推哪幾支。', res:'4 種', resLabel:'狀態自動分類', img:'assets/work/tracker_200k.jpg',
+    pain:['以前要等月初匯出上個月的報表，才知道哪些影片差一點就破 20 萬，那時候已經來不及導流了'],
     how:['Google Apps Script 網頁應用，只開放公司組織內部存取','本月觀看＝現在觀看－月初基準；每天 03:00 自動快照','日均成長：用現在觀看對比 1–3 天前的快照計算','依剩餘天數預估，自動分成要推、觀察、會自然到、已達標','自動掃稿單，依上架日期找到對應分頁，帶出製作人','每月 1 號自動結算上個月並存檔，再建新月份基準'],
-    out:['一打開就知道「今天要推哪幾支」','標出上次打開後新轉紅、剛達標的影片','導流資源集中在差一點的影片'],
+    out:['一打開就看到「要推、觀察、會自然到、已達標」四種分類，導流資源集中在差一點的影片','自動對照稿單帶出製作人，每月 1 號自動結算上個月'],
     shots:['assets/work/tracker_200k.jpg']},
   {title:'競頻爆片雷達', desc:'掃描四家新聞台過去 48 小時的影片，用統計找出異常爆的片，再用 Gemini 歸成題目，標出我們還沒做的。', res:'1,098 支', resLabel:'單次掃描影片數', img:'assets/work/radar.jpg',
     pain:['找題材最花時間，常靠滑社群和個人經驗','怕漏掉別台正在爆的題目'],
