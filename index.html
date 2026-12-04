@@ -785,7 +785,7 @@ const TOOLS = [
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
   {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
     pain:['國際記者會需要即時口譯','口譯成本高，臨時很難找到人'],
-    how:['收音：VB-Cable 擷取直播音訊','切段：Silero VAD 偵測人聲，每段送出辨識','語音轉文字：Groq 上的 Whisper 模型','翻譯：LLM 翻成繁體中文，OpenCC 統一繁體用字','顯示：OBS Browser Source 字幕介面，畫面保留最近 4 句'],
+    how:['收音：VB-Cable 擷取直播音訊','切段：Silero VAD 偵測人聲，每段送出辨識','語音轉文字：Groq 上的 Whisper 模型','翻譯：Groq 上的 Llama 3.3 翻成繁體中文，OpenCC 統一繁體用字','顯示：OBS Browser Source 字幕介面，畫面保留最近 4 句'],
     out:['不用口譯也能開外電直播','免費額度內每日約 6 小時直播量'],
     shots:['assets/work/ai_translate_obs.jpg']},
   {title:'社群圖卡產生器', desc:'在新聞文章頁按一下，自動帶入標題、照片與畫面來源，產出統一版型的社群圖卡。', res:'1 鍵', resLabel:'自動帶入文章內容', img:'assets/work/social_card_tool_panel.jpg', pos:'center top',
