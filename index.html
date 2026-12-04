@@ -576,7 +576,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   <div class="stats rv d3">
     <div class="stat"><div class="num">−<span data-count="67">0</span><em>%</em></div><p>直播設定工時<br>3 小時 → 1 小時</p></div>
     <div class="stat"><div class="num"><span data-count="10">0</span><em>+</em></div><p>自製 AI 與自動化工具<br>從字幕、上稿到直播</p></div>
-    <div class="stat"><div class="num">0.006<em>美元</em></div><p>單支短影音 AI 字幕費用<br>導入前先算清楚成本</p></div>
+    <div class="stat"><div class="num">0.006<em>美元</em></div><p>單支短影音語音辨識費用<br>59 支實測平均</p></div>
     <div class="stat"><div class="num"><span data-count="80">0</span><em>萬+</em></div><p>鏡新聞主頻道訂閱<br>懂新聞，才知道工具該幫哪裡</p></div>
   </div>
 </section>
@@ -590,7 +590,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
   <div class="jd">
     <div class="jd-row rv"><div class="i">A</div>
       <h3>評估並導入適合新聞室的 AI 工具</h3>
-      <ul><li>字幕從現成 SaaS 改為自建 Premiere AI 插件，依<b>準確度、斷句、每月費用</b>比較後決定</li><li>依成本做決策：單支短影音 AI 字幕約 <b>US$0.006</b>；廠商 AI 剪輯每小時 400 元，評估後另找替代方案</li><li>取得 iPAS AI 應用規劃師（初級）證照</li></ul>
+      <ul><li>字幕從現成 SaaS 改為自建 Premiere AI 插件，依<b>準確度、斷句、每月費用</b>比較後決定</li><li>依成本做決策：單支短影音語音辨識約 <b>US$0.006</b>（59 支實測平均）；廠商 AI 剪輯每小時 400 元，評估後另找替代方案</li><li>取得 iPAS AI 應用規劃師（初級）證照</li></ul>
       <div class="proof">5+<span>AI 工具用在產製現場</span><a class="jd-link" href="#ai">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">B</div>
       <h3>優化與自動化新聞產製流程、建立數據監測</h3>
@@ -741,7 +741,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
       </div>
       <div class="box rv d2"><h4>技能</h4>
         <div class="skills">
-          <div><span>AI</span><span>Gemini、Groq、Whisper、ElevenLabs Scribe、Prompt 設計、Claude 輔助開發</span></div>
+          <div><span>AI</span><span>Gemini、Claude API、Groq（Llama、Whisper）、ElevenLabs Scribe、Prompt 設計、AI 輔助開發</span></div>
           <div><span>自動化</span><span>Google Apps Script、n8n、Chrome 擴充、API 串接、Slack webhook</span></div>
           <div><span>數據</span><span>YouTube 後台分析、A/B 測試、週報、追蹤工具</span></div>
           <div><span>影音</span><span>Premiere Pro、After Effects、vMix、OBS</span></div>
@@ -778,10 +778,10 @@ const TOOLS = [
     how:['1. 13:35 後抓即時報價；資料未到 13:30 定案前自動重試','2. 13:45 後補抓族群強弱，並與證交所官方定案值交叉核對','3. 核對沒通過，生成按鈕會被鎖住；資料可先手動修正','4. AI 生成標題與內文，依漲跌自動帶出配圖','5. 一鍵搜尋其他媒體比對數字，搭配發布前人工檢查清單'],
     out:['記者只需審核與發稿','數字以證交所定案值為準，AI 不能改數字','文末自動標註「AI 協助撰寫、經人工核實」'],
     shots:['assets/work/stock_1.jpg','assets/work/stock_2.jpg','assets/work/stock_3.jpg','assets/work/stock_4.jpg','assets/work/stock_5.jpg']},
-  {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音字幕費用', img:'assets/work/ai_premiere_plugin.jpg',
+  {title:'Premiere AI 字幕插件', desc:'在剪輯軟體裡一鍵語音辨識上字，搭配新聞專有名詞字詞庫。', res:'0.006 美元', resLabel:'單支短影音語音辨識費用', img:'assets/work/ai_premiere_plugin.jpg',
     pain:['現成字幕服務斷句不準，人名、專有名詞常錯','每天約 20 支 1 分鐘短影音，上字最花時間'],
-    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，預算設定每月 NT$30 以內','語音辨識：ElevenLabs Scribe v2 API','斷句與校正：Claude Haiku 4.5（Anthropic API），依字幕安全框決定長度','字詞庫：JSON 格式的專有名詞表，辨識後自動校正錯字','插件框架：Adobe UXP 面板，搭配本機 Python 後端'],
-    out:['內容產出效率提升 15%','單支短影音字幕約 0.006 美元','字詞庫越用越準'],
+    how:['先分析 6 組字幕檔的錯誤類型（人名、成語、語意反轉）','比較語音辨識服務，設定每月 US$5 預算上限，超過自動停止呼叫','語音辨識：ElevenLabs Scribe v2 API','斷句與校正：Claude Haiku 4.5（Anthropic API），依字幕安全框決定長度','字詞庫：JSON 格式的專有名詞表，辨識後自動校正錯字','插件框架：Adobe UXP 面板，搭配本機 Python 後端'],
+    out:['內容產出效率提升 15%','單支短影音語音辨識約 0.006 美元（59 支實測平均）','字詞庫越用越準'],
     shots:['assets/work/ai_premiere_plugin.jpg','assets/work/ai_caption_list.jpg','assets/work/ai_glossary.jpg']},
   {title:'AI 即時翻譯字幕（直播）', desc:'外電直播即時聽英文、翻成繁中字幕，直接疊在 OBS 直播畫面上。', res:'6 小時', resLabel:'每日免費額度可支援', img:'assets/work/ai_translate_obs.jpg',
     pain:['國際記者會需要即時口譯','口譯成本高，臨時很難找到人'],
@@ -810,7 +810,7 @@ const MONITOR=[
     how:['Google Apps Script 網頁應用，電腦和手機都能看','本月觀看＝現在觀看－月初基準，算出日均增量','依剩餘天數預估能不能自然達標，自動分狀態','對照稿單帶出製作人，長片與 Shorts 分開排序，可切換圖卡／列表'],
     out:['一打開就知道「今天要推哪幾支」','導流資源集中在差一點的影片'],
     shots:['assets/work/tracker_200k.jpg']},
-  {title:'競頻爆片雷達', desc:'掃描競爭頻道過去 48 小時的影片，算出哪些題目正在爆、我們做了沒，以及適不適合做一刀未剪。', res:'1,098 支', resLabel:'每次掃描影片數', img:'assets/work/radar.jpg',
+  {title:'競頻爆片雷達', desc:'掃描競爭頻道過去 48 小時的影片，算出哪些題目正在爆、我們做了沒，以及適不適合做一刀未剪。', res:'1,098 支', resLabel:'單次掃描影片數', img:'assets/work/radar.jpg',
     pain:['找題材最花時間，常靠滑社群和個人經驗','怕漏掉別台正在爆的題目'],
     how:['Google Apps Script 定時抓三立、民視、TVBS、東森等頻道新片','用「觀看 ÷ 頻道平均」算爆發倍數，同一題目自動歸群','比對自家頻道，標出「已做／還沒做」','依影片長度與類型，提示 Shorts 在爆、可做一刀未剪'],
     out:['48 小時內在爆的題目一頁看完','「還沒做」的題目直接成為選題清單'],
