@@ -594,11 +594,11 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
       <div class="proof">5+<span>AI 工具用在產製現場</span><a class="jd-link" href="#ai">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">B</div>
       <h3>優化與自動化新聞產製流程、建立數據監測</h3>
-      <ul><li>直播自動化設定系統：多頻道直播設定從 <b>3 小時縮到 1 小時</b></li><li>監測：單月 20 萬觀看追蹤、YT 週報草稿自動產生、縮圖 A/B 測試</li><li>告警：廠商伺服器斷線、自動化流程出錯，即時推到 Slack</li></ul>
+      <ul><li>直播自動化設定系統：多頻道直播設定從 <b>3 小時縮到 1 小時</b></li><li>監測：單月 20 萬觀看追蹤器、競頻爆片雷達、縮圖 A/B 測試</li><li>告警：廠商伺服器斷線、自動化流程出錯，即時推到 Slack</li></ul>
       <div class="proof">−67%<span>直播設定工時</span><a class="jd-link" href="#auto">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">C</div>
       <h3>協調技術團隊維持系統運作</h3>
-      <ul><li>和直播快剪平台廠商對接斷線通知 webhook，協助追查影音不同步問題</li><li>處理 AI 模型下線、OAuth 授權到期、多人同時操作衝突等維運問題</li><li>自動化平台遇到第三方資安事件時，當天完成止血與查證</li></ul>
+      <ul><li>和直播快剪平台廠商對接斷線通知 webhook，並回報影音不同步問題</li><li>處理 AI 模型下線、OAuth 授權到期、多人同時操作衝突等維運問題</li><li>自動化平台遇到第三方資安事件時，立即移除服務、更新 API 金鑰，改用其他方案讓工具繼續運作</li></ul>
       <div class="proof">即時<span>異常推 Slack 告警</span><a class="jd-link" href="#evo">看案例 <i>↗</i></a></div></div>
     <div class="jd-row rv"><div class="i">D</div>
       <h3>工具培訓</h3>
@@ -675,9 +675,7 @@ footer{text-align:center;padding:40px 20px 60px;font-size:12.5px;color:var(--mut
     </div>
     <div class="side-facts">
       <div class="fact rv d1"><div class="k">單月 20 萬觀看追蹤器</div><div class="v">即時<em>排序</em></div><p>找出「快達標」的影片優先導流，詳見下方自製監測工具。</p></div>
-      <div class="fact rv d2"><div class="k">YT 週報草稿</div><div class="v">每週一<em>08:00</em></div><p>自動產生週報信件草稿，主旨日期區間自動計算。</p></div>
-      <div class="fact rv d3"><div class="k">異常告警</div><div class="v">Slack<em>即時</em></div><p>廠商伺服器斷線、自動化流程出錯、著作權聲明信，第一時間通知。</p></div>
-    </div>
+      <div class="fact rv d2"><div class="k">每月自動結算</div><div class="v">每月 1 號<em>00:00</em></div><p>自動結算上個月成績存檔，再建立新月份的基準，不用人工整理。</p></div>
   </div>
 
   <div class="subhead rv" id="montools"><h3>自製監測工具</h3><p>Google Apps Script 網頁工具，點卡片看痛點與做法</p></div>
@@ -807,12 +805,12 @@ const FLOWS = [
 const MONITOR=[
   {title:'單月 20 萬觀看追蹤器', desc:'自動盤點本月影片離 20 萬觀看門檻還差多少，分成「要推、觀察、會自然到、已達標」四種狀態，告訴團隊該導流哪幾支。', res:'4 種', resLabel:'狀態自動分類', img:'assets/work/tracker_200k.jpg',
     pain:['單月 20 萬觀看是團隊的重要門檻，但不知道哪些片「差一點」','等到月底才發現來不及導流'],
-    how:['Google Apps Script 網頁應用，電腦和手機都能看','本月觀看＝現在觀看－月初基準，算出日均增量','依剩餘天數預估能不能自然達標，自動分狀態','對照稿單帶出製作人，長片與 Shorts 分開排序，可切換圖卡／列表'],
-    out:['一打開就知道「今天要推哪幾支」','導流資源集中在差一點的影片'],
+    how:['Google Apps Script 網頁應用，只開放公司組織內部存取','本月觀看＝現在觀看－月初基準；每天 03:00 自動快照','日均成長：用現在觀看對比 1–3 天前的快照計算','依剩餘天數預估，自動分成要推、觀察、會自然到、已達標','自動掃稿單，依上架日期找到對應分頁，帶出製作人','每月 1 號自動結算上個月並存檔，再建新月份基準'],
+    out:['一打開就知道「今天要推哪幾支」','標出上次打開後新轉紅、剛達標的影片','導流資源集中在差一點的影片'],
     shots:['assets/work/tracker_200k.jpg']},
-  {title:'競頻爆片雷達', desc:'掃描競爭頻道過去 48 小時的影片，算出哪些題目正在爆、我們做了沒，以及適不適合做一刀未剪。', res:'1,098 支', resLabel:'單次掃描影片數', img:'assets/work/radar.jpg',
+  {title:'競頻爆片雷達', desc:'掃描四家新聞台過去 48 小時的影片，用統計找出異常爆的片，再用 Gemini 歸成題目，標出我們還沒做的。', res:'1,098 支', resLabel:'單次掃描影片數', img:'assets/work/radar.jpg',
     pain:['找題材最花時間，常靠滑社群和個人經驗','怕漏掉別台正在爆的題目'],
-    how:['Google Apps Script 定時抓三立、民視、TVBS、東森等頻道新片','用「觀看 ÷ 頻道平均」算爆發倍數，同一題目自動歸群','比對自家頻道，標出「已做／還沒做」','依影片長度與類型，提示 Shorts 在爆、可做一刀未剪'],
+    how:['Apps Script ＋ YouTube Data API：抓三立、民視、TVBS、東森與自家過去 48 小時上架的片','爆發倍數＝每小時觀看 ÷ 該台「同長度、同時段」影片的中位數','超過 2 倍、且觀看破 1 萬才算「爆」，避免小量雜訊','Gemini 2.5 Flash 把同一事件的爆片歸成同一題，並比對自家已發的片，標出已做／還沒做','1–3 分鐘的片自動判斷是 Shorts 還是橫式；5 分鐘以上的橫式在漲，提示可做一刀未剪','20 分鐘內不重抓，保護 API 配額'],
     out:['48 小時內在爆的題目一頁看完','「還沒做」的題目直接成為選題清單'],
     shots:['assets/work/radar.jpg']},
 ];
